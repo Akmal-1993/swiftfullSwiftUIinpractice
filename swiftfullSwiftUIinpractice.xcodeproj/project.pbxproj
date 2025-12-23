@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C11512EB2EFAB39C006F0030 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = C11512EA2EFAB39C006F0030 /* SDWebImageSwiftUI */; };
+		C11512FD2EFACFA9006F0030 /* SwiftfulUI in Frameworks */ = {isa = PBXBuildFile; productRef = C11512FC2EFACFA9006F0030 /* SwiftfulUI */; };
+		C11513002EFAD064006F0030 /* SwiftfulRouting in Frameworks */ = {isa = PBXBuildFile; productRef = C11512FF2EFAD064006F0030 /* SwiftfulRouting */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		C11512DB2EFAB168006F0030 /* swiftfullSwiftUIinpractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = swiftfullSwiftUIinpractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C11512FD2EFACFA9006F0030 /* SwiftfulUI in Frameworks */,
+				C11513002EFAD064006F0030 /* SwiftfulRouting in Frameworks */,
+				C11512EB2EFAB39C006F0030 /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +74,9 @@
 			);
 			name = swiftfullSwiftUIinpractice;
 			packageProductDependencies = (
+				C11512EA2EFAB39C006F0030 /* SDWebImageSwiftUI */,
+				C11512FC2EFACFA9006F0030 /* SwiftfulUI */,
+				C11512FF2EFAD064006F0030 /* SwiftfulRouting */,
 			);
 			productName = swiftfullSwiftUIinpractice;
 			productReference = C11512DB2EFAB168006F0030 /* swiftfullSwiftUIinpractice.app */;
@@ -94,6 +106,11 @@
 			);
 			mainGroup = C11512D22EFAB168006F0030;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C11512E92EFAB39C006F0030 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+				C11512FB2EFACFA9006F0030 /* XCRemoteSwiftPackageReference "SwiftfulUI" */,
+				C11512FE2EFAD064006F0030 /* XCRemoteSwiftPackageReference "SwiftfulRouting" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C11512DC2EFAB168006F0030 /* Products */;
 			projectDirPath = "";
@@ -345,6 +362,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C11512E92EFAB39C006F0030 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+		C11512FB2EFACFA9006F0030 /* XCRemoteSwiftPackageReference "SwiftfulUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftfulThinking/SwiftfulUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		C11512FE2EFAD064006F0030 /* XCRemoteSwiftPackageReference "SwiftfulRouting" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftfulThinking/SwiftfulRouting.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.1.8;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C11512EA2EFAB39C006F0030 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11512E92EFAB39C006F0030 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+		C11512FC2EFACFA9006F0030 /* SwiftfulUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11512FB2EFACFA9006F0030 /* XCRemoteSwiftPackageReference "SwiftfulUI" */;
+			productName = SwiftfulUI;
+		};
+		C11512FF2EFAD064006F0030 /* SwiftfulRouting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C11512FE2EFAD064006F0030 /* XCRemoteSwiftPackageReference "SwiftfulRouting" */;
+			productName = SwiftfulRouting;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C11512D32EFAB168006F0030 /* Project object */;
 }
