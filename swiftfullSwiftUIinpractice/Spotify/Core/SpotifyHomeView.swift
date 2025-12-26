@@ -6,10 +6,13 @@
 //
 
 import SwiftUI
+import SwiftfulUI
 
 struct SpotifyHomeView: View {
     @State private var currentUser: User? = nil
     @State private var selectedCategory: Category? = nil
+    @State private var products: [Product] = []
+    
     
     var body: some View {
         ZStack{
@@ -18,6 +21,12 @@ struct SpotifyHomeView: View {
                 
                 LazyVStack(spacing: 1, pinnedViews: [.sectionHeaders], content: {
                     Section {
+                        VStack {
+                            reacntsSection
+                            
+                        }
+                        .padding(.horizontal, 16)
+                        
                         ForEach(0..<10){ _ in
                           Rectangle()
                                 .fill(Color.red)
@@ -46,6 +55,8 @@ struct SpotifyHomeView: View {
     private func getData() async {
         do {
             currentUser = try await DatabaseHelper().getUsers().first
+            products = try await Array(DatabaseHelper().getProducts().prefix(8))
+            
         } catch {
             
         }
@@ -90,7 +101,22 @@ struct SpotifyHomeView: View {
         .padding(.leading,7)
         .background(Color.spotifyBlack)
     }
-        
+      
+    
+    
+    
+    private var reacntsSection: some View {
+        NonLazyVGrid(columns: 2, alignment: .center, spacing: 10, items: products) {
+            product in
+            if let product {
+                SpotifyRecentsCell(
+                    imgageName: product.firstImage,
+                    title: product.title
+                )
+            }
+
+        }
+    }
 }
 
 #Preview {

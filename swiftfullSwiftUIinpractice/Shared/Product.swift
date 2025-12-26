@@ -8,12 +8,12 @@
 import Foundation
 
 struct ProductArray: Codable {
-    let products: [Product]
+    let products : [Product]
     let total, skip, limit: Int
 }
 
 struct Product: Codable, Identifiable {
-    let id: Int
+    var id: Int
     let title, description: String
     let price: Double // Double not Int
     let discountPercentage, rating: Double
