@@ -20,16 +20,16 @@ struct SportfyCategoryCell: View {
             .padding(.horizontal, 10)
             .themeColors(isSelected: isSelected)
             .clipShape(RoundedRectangle(cornerRadius: 16))
-        }
-        
+    }
+    
 }
 
 
 extension View {
     func themeColors(isSelected: Bool) -> some View {
         self
-        .background(isSelected ? .spotifyGreen : .spotifyDarkGray)
-        .foregroundStyle(isSelected ? .spotifyBlack : .spotifyWhite)
+            .background(isSelected ? .spotifyGreen : .spotifyDarkGray)
+            .foregroundStyle(isSelected ? .spotifyBlack : .spotifyWhite)
     }
 }
 #Preview {
@@ -40,8 +40,8 @@ extension View {
             
             SportfyCategoryCell(title: "akmal")
             SportfyCategoryCell(title: "akmal")
-                
-           
+            
+            
             SportfyCategoryCell(isSelected: true)
             
             
